@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="ChangeString/ChangeString.csproj" />
   <Project Path="CyberHack/CyberHack.csproj" />
+  <Project Path="HeroPerk/HeroPerk.csproj" />
   <Project Path="RightSize/RightSize.csproj" />
 </Solution>

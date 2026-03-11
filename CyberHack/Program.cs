@@ -1,21 +1,35 @@
 ﻿using System;
 using System.ComponentModel;
 using System.Runtime.InteropServices;
+using System.Xml;
 
 namespace CyberHack
 {
     public class Program
     {
         private static void Main(string[] args)
-        {/*
+        {
+            
+            
+            
+            
+            
+            
+            
+            
+            /*
             string user_Input = Console.ReadLine();
             string user_Input_2nd_line = Console.ReadLine();*/
 
         
-            string question, response; question_2; response_2
-            
+            string question, response; 
+
+
             question = Console.ReadLine();
-            question_2 = Console.ReadLine();
+            //string user_Input = Console.ReadLine();
+            
+
+    
 
             
             switch (question)
@@ -43,31 +57,61 @@ namespace CyberHack
                     break;
             }
 
-            switch (question)
+            while (true)
+            {
+                
+                string input = Console.ReadLine();
+                if (input == "CorporateServer"){
+                    continue;
+                }
+                else if (input == "BankDataBase"){
+                    continue;
+                }
+                else if (input == "SmartCityCore")
+                {
+                    continue;
+                }
+                else if (input == "MilitaryAI")
+                {
+                    continue;
+                }
+                else
+                {
+                    continue;
+        
+                }
+                
+/*
+
+CorporateServer , 
+        BankDataBase ,
+        SmartCityCore ,
+        MilitaryAI
+            switch (user_Input)
             {
                 case "BruteForce":
+                    output = Console.WriteLine ("System Hacked");
+                    break;
+                case "Phishing":
                     response_2 = "System Hacked";
                     break;
-                case "Phishing":
-                    response = "System Hacked";
-                    break;
                 case "Backdoor":
-                    response = "System Hacked";
+                    response_2 = "System Hacked";
                     break;
                 case "ZeroDay":
-                    response = "System Hacked";
+                    response_2 = "System Hacked";
                     break;
                 case "AIOverride":
-                    response = "System Hacked";
+                    response_2 = "System Hacked";
                     break;
                 case "QuantumExploit":
-                    response = "System Hacked";
+                    response_2 = "System Hacked";
                     break;
                 default:
-                    response = "System Secure";
+                    response_2 = "System Secure";
                     break;
             }
-
+*/
             // Responder adequadamente
             Console.WriteLine(response);
 /*
