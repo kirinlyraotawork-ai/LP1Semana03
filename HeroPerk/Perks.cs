@@ -11,19 +11,6 @@ namespace HeroPerk
         DoubleJump = 1 << 3
     }
 
-    string w, a, s, d;
-
-    foreach(char i in args[0])
-    {
-        if (i == w){
-        return Console.Write("Warpshift");
-        continue;
-        }
-    }
-
-
-
-
-//switch (question)
+    
 }
 
