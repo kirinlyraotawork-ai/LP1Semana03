@@ -12,49 +12,50 @@ namespace HeroPerk
         Perks doublePerk = Perks.DoubleJump;
         doublePerk &= ~Perks.DoubleJump;
 
-        
+    
     foreach(char i in args[0])
     {
         if(i == 'w')
         {
-            Console.Write(Perks.WarpShift);
+            doublePerk ^= Perks.WarpShift;
         continue;
         }
         if(i == 'a')
         {
-            Console.Write(Perks.Stealth);
+            doublePerk ^=Perks.Stealth;
         continue;
         }
         if(i == 'd')
         {
-            Console.Write(Perks.DoubleJump);
+            doublePerk ^=Perks.DoubleJump;
             //if (i.Length )
         continue;
         }
         if(i == 's')
         {
-            Console.Write(Perks.AutoHeal);
-        else
-            {    
-            Console.WriteLine("!Not gonna make it!");
-            }
+            doublePerk ^=Perks.AutoHeal;
         continue;
         }
         else
         {
             Console.WriteLine("!No perks at all!");
         }
-
-        if ((doublePerk & Perks.Stealth) == Perks.Stealth)
-            Console.WriteLine("!Silent Jumper!");
-
-        
-
-        
-        
-
     }
 
+
+        Console.WriteLine(doublePerk);
+
+        if ((doublePerk & Perks.Stealth) == Perks.Stealth && ((doublePerk & Perks.DoubleJump) == Perks.DoubleJump))
+        {
+                    
+               Console.WriteLine("!Silent Jumper!");
+        }
+        
+        if ((doublePerk & Perks.AutoHeal)!= Perks.AutoHeal)
+                {
+                    Console.WriteLine("!Not gonna make it!");
+                
+                }
 
 
 
